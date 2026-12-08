@@ -1,1 +1,136 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pardus</title><link rel="stylesheet" href="style.css"></head><body><main><header><small>YERLİ TEKNOLOJİ SERGİSİ • 01/10</small><hr><small>MERAK ET · OKUT · KEŞFET</small><h1>Pardus</h1><div>Türkiye’nin açık kaynak işletim sistemi</div></header><div class="content"><div class="visual"><svg viewBox="0 0 340 170" role="img" aria-label="Temsili teknoloji simgesi"><circle cx="170" cy="85" r="72" fill="none" stroke="#9cb6cf" stroke-dasharray="5 6"/><rect x="110" y="25" width="120" height="120" rx="24" fill="#123d65"/><text x="170" y="108" font-size="64" text-anchor="middle" fill="white">▣</text></svg><div class="caption">Temsili görsel — gerçek görsel eklenecek</div></div><section class="panel"><h2>Pardus nedir?</h2><p>TÜBİTAK ULAKBİM tarafından geliştirilen Linux tabanlı, ücretsiz ve açık kaynak kodlu bir işletim sistemidir.</p><hr><h2>Ne işe yarar?</h2><p>İnternete girmeyi, belge hazırlamayı ve uygulama çalıştırmayı sağlar.</p></section><section class="panel fact"><h2>💡 Biliyor muydun?</h2><p>Okullardaki etkileşimli tahtalar için Pardus ETAP geliştirilmiştir.</p></section><section class="panel" id="quiz" data-correct="false" data-hint="Özgür yazılım dünyasını düşün." data-success="Açık kaynak dünyasını keşfettin!"><small>KENDİNİ TEST ET</small><h2>Pardus için lisans ücreti ödemek gerekir mi?</h2><div class="choices"><button data-answer="true">Evet</button><button data-answer="false">Hayır</button></div><div id="feedback" aria-live="polite" hidden></div><button id="reset" hidden>↻ Yeniden dene</button></section><a class="cta" href="https://www.pardus.org.tr/">Daha fazlasını keşfet ↗</a><footer>KEŞFET · ÖĞREN · ÜRET<br><a href="index.html">Tüm teknolojiler</a></footer></div><script src="script.js"></script></main></body></html>
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#12141a">
+  <title>Pardus — Yerli Teknoloji Sergisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="pardus">
+  <main class="exhibit-shell">
+    <header class="hero">
+      <!-- Thematic Motif: Open-Source Terminal Grid & Window Frames -->
+      <svg class="hero-motif" viewBox="0 0 420 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <defs>
+          <pattern id="pardus-grid" width="28" height="28" patternUnits="userSpaceOnUse">
+            <path d="M 28 0 L 0 0 0 28" fill="none" stroke="rgba(245,184,65,0.28)" stroke-width="0.7"/>
+          </pattern>
+        </defs>
+        <rect width="420" height="260" fill="url(#pardus-grid)"/>
+        <rect x="248" y="34" width="144" height="96" rx="10" fill="none" stroke="#f5b841" stroke-width="1.4"/>
+        <line x1="248" y1="54" x2="392" y2="54" stroke="#f5b841" stroke-width="1"/>
+        <circle cx="262" cy="44" r="3" fill="#f5b841"/>
+        <circle cx="274" cy="44" r="3" fill="rgba(245,184,65,0.55)"/>
+        <circle cx="286" cy="44" r="3" fill="rgba(245,184,65,0.35)"/>
+        <path d="M266 76 L282 88 L266 100 M292 100 H322" fill="none" stroke="#f5b841" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+
+      <div class="hero-topbar">
+        <span class="exhibit-index"><span class="dot"></span>01 / 10</span>
+        <a class="hub-link" href="index.html">Tüm Sergi</a>
+      </div>
+
+      <div class="hero-body">
+        <p class="hero-kicker">MERAK ET · OKUT · KEŞFET</p>
+        <div class="hero-title-row">
+          <h1>Pardus</h1>
+          <div class="hero-badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="13" rx="2"/>
+              <path d="M8 21h8M12 17v4M7 9l2.5 2L7 13M12 13h4"/>
+            </svg>
+          </div>
+        </div>
+        <p class="hero-subtitle">Türkiye’nin açık kaynak işletim sistemi</p>
+        <span class="discovered-pill" id="discovered-pill" hidden>✓ Bu durağı keşfettin</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <figure class="visual-card">
+        <div class="visual-frame">
+          <img src="images/pardus.webp" alt="Pardus işletim sistemini gösteren bilgisayar monitörü, etkileşimli tahta ve geometrik Anadolu parsı simgesi" width="960" height="540" decoding="async">
+        </div>
+        <figcaption class="visual-caption">Özgür, açık kaynaklı ve okullardaki etkileşimli tahtalarda kullanılan yerli işletim sistemi</figcaption>
+      </figure>
+
+      <section class="panel">
+        <div class="info-block">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/>
+              </svg>
+            </span>
+            <h2>Pardus nedir?</h2>
+          </div>
+          <p>TÜBİTAK ULAKBİM tarafından geliştirilen Linux tabanlı, ücretsiz ve açık kaynak kodlu bir işletim sistemidir.</p>
+        </div>
+
+        <div class="info-block">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </span>
+            <h2>Ne işe yarar?</h2>
+          </div>
+          <p>İnternete girmeyi, belge hazırlamayı ve uygulama çalıştırmayı sağlar.</p>
+        </div>
+      </section>
+
+      <section class="panel panel--fact">
+        <div class="section-heading">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>
+            </svg>
+          </span>
+          <h2>Biliyor muydun?</h2>
+        </div>
+        <p>Okullardaki etkileşimli tahtalar için Pardus ETAP geliştirilmiştir.</p>
+      </section>
+
+      <section class="panel panel--quiz" id="quiz" data-correct="false" data-hint="Özgür yazılım dünyasını düşün." data-success="Açık kaynak dünyasını keşfettin!">
+        <span class="quiz-eyebrow">KENDİNİ TEST ET</span>
+        <h2 class="quiz-question">Pardus için lisans ücreti ödemek gerekir mi?</h2>
+        <div class="choices">
+          <button type="button" class="choice-btn" data-answer="true" aria-pressed="false">Evet</button>
+          <button type="button" class="choice-btn" data-answer="false" aria-pressed="false">Hayır</button>
+        </div>
+        <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+        <button type="button" id="reset" class="reset-btn" hidden>↻ Yeniden dene</button>
+      </section>
+
+      <a class="cta-btn" href="https://www.pardus.org.tr/" target="_blank" rel="noopener noreferrer">
+        <span>Daha fazlasını keşfet</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17L17 7M9 7h8v8"/>
+        </svg>
+      </a>
+
+      <nav class="exhibit-nav" aria-label="Duraklar arası geçiş">
+        <a class="exhibit-nav-link" href="enabiz.html">
+          <span class="exhibit-nav-label">← Önceki Durak</span>
+          <span class="exhibit-nav-title">10 · e-Nabız</span>
+        </a>
+        <a class="exhibit-nav-link exhibit-nav-link--next" href="t3ai.html">
+          <span class="exhibit-nav-label">Sonraki Durak →</span>
+          <span class="exhibit-nav-title">02 · T3 AI</span>
+        </a>
+      </nav>
+
+      <footer class="site-footer">
+        <p class="footer-motto">KEŞFET · ÖĞREN · ÜRET</p>
+        <a class="footer-link" href="index.html">Tüm teknolojiler</a>
+      </footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

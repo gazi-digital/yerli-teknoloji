@@ -1,1 +1,139 @@
-<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TRUBA</title><link rel="stylesheet" href="style.css"></head><body><main><header><small>YERLİ TEKNOLOJİ SERGİSİ • 07/10</small><hr><small>MERAK ET · OKUT · KEŞFET</small><h1>TRUBA</h1><div>Yüksek başarımlı hesaplama</div></header><div class="content"><div class="visual"><svg viewBox="0 0 340 170" role="img" aria-label="Temsili teknoloji simgesi"><circle cx="170" cy="85" r="72" fill="none" stroke="#9cb6cf" stroke-dasharray="5 6"/><rect x="110" y="25" width="120" height="120" rx="24" fill="#123d65"/><text x="170" y="108" font-size="64" text-anchor="middle" fill="white">▦</text></svg><div class="caption">Temsili görsel — gerçek görsel eklenecek</div></div><section class="panel"><h2>TRUBA nedir?</h2><p>Türkiye’nin bilimsel araştırmalar için yüksek başarımlı hesaplama altyapısıdır.</p><hr><h2>Ne işe yarar?</h2><p>Araştırmacıların büyük veri kümelerini işlemesine ve karmaşık hesaplamalar yapmasına yardımcı olur.</p></section><section class="panel fact"><h2>💡 Biliyor muydun?</h2><p>Birçok işlemci aynı hesaplama üzerinde birlikte çalışabilir.</p></section><section class="panel" id="quiz" data-correct="true" data-hint="Paralel hesaplamayı düşün." data-success="Süper bilgisayarların gücünü keşfettin!"><small>KENDİNİ TEST ET</small><h2>Birden fazla bilgisayarın işlem gücü birleştirilebilir mi?</h2><div class="choices"><button data-answer="true">Evet</button><button data-answer="false">Hayır</button></div><div id="feedback" aria-live="polite" hidden></div><button id="reset" hidden>↻ Yeniden dene</button></section><a class="cta" href="https://www.truba.gov.tr/">Daha fazlasını keşfet ↗</a><footer>KEŞFET · ÖĞREN · ÜRET<br><a href="index.html">Tüm teknolojiler</a></footer></div><script src="script.js"></script></main></body></html>
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#110f17">
+  <title>TRUBA — Yerli Teknoloji Sergisi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="truba">
+  <main class="exhibit-shell">
+    <header class="hero">
+      <!-- Thematic Motif: Parallel Supercomputer Server Rack Matrix -->
+      <svg class="hero-motif" viewBox="0 0 420 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <g fill="none" stroke="#fb923c" stroke-width="1.2">
+          <rect x="255" y="28" width="42" height="148" rx="4" opacity="0.65"/>
+          <rect x="307" y="28" width="42" height="148" rx="4" opacity="0.65"/>
+          <rect x="359" y="28" width="42" height="148" rx="4" opacity="0.65"/>
+          <line x1="264" y1="50" x2="288" y2="50" stroke="#38bdf8" stroke-width="2.5"/>
+          <line x1="264" y1="74" x2="288" y2="74" stroke-width="2.5"/>
+          <line x1="264" y1="98" x2="288" y2="98" stroke-width="2.5" opacity="0.6"/>
+          <line x1="316" y1="50" x2="340" y2="50" stroke-width="2.5"/>
+          <line x1="316" y1="74" x2="340" y2="74" stroke="#38bdf8" stroke-width="2.5"/>
+          <line x1="316" y1="98" x2="340" y2="98" stroke-width="2.5"/>
+          <line x1="368" y1="50" x2="392" y2="50" stroke-width="2.5" opacity="0.7"/>
+          <line x1="368" y1="74" x2="392" y2="74" stroke-width="2.5"/>
+          <line x1="368" y1="98" x2="392" y2="98" stroke="#38bdf8" stroke-width="2.5"/>
+        </g>
+      </svg>
+
+      <div class="hero-topbar">
+        <span class="exhibit-index"><span class="dot"></span>07 / 10</span>
+        <a class="hub-link" href="index.html">Tüm Sergi</a>
+      </div>
+
+      <div class="hero-body">
+        <p class="hero-kicker">MERAK ET · OKUT · KEŞFET</p>
+        <div class="hero-title-row">
+          <h1>TRUBA</h1>
+          <div class="hero-badge-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="6" rx="1.5"/>
+              <rect x="3" y="14" width="18" height="6" rx="1.5"/>
+              <path d="M7 7h.01M7 17h.01M11 7h6M11 17h6"/>
+            </svg>
+          </div>
+        </div>
+        <p class="hero-subtitle">Yüksek başarımlı hesaplama</p>
+        <span class="discovered-pill" id="discovered-pill" hidden>✓ Bu durağı keşfettin</span>
+      </div>
+    </header>
+
+    <div class="content">
+      <figure class="visual-card">
+        <div class="visual-frame">
+          <img src="images/truba.webp" alt="Bilimsel hesaplamalar yapan yüksek başarımlı süper bilgisayar sunucu koridoru ve ışıklı veri simülasyonu görseli" width="960" height="540" decoding="async">
+        </div>
+        <figcaption class="visual-caption">Binlerce işlemcinin aynı anda bilimsel hesaplamalar yaptığı süper bilgisayar altyapısı</figcaption>
+      </figure>
+
+      <section class="panel">
+        <div class="info-block">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/>
+              </svg>
+            </span>
+            <h2>TRUBA nedir?</h2>
+          </div>
+          <p>Türkiye’nin bilimsel araştırmalar için yüksek başarımlı hesaplama altyapısıdır.</p>
+        </div>
+
+        <div class="info-block">
+          <div class="section-heading">
+            <span class="section-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </span>
+            <h2>Ne işe yarar?</h2>
+          </div>
+          <p>Araştırmacıların büyük veri kümelerini işlemesine ve karmaşık hesaplamalar yapmasına yardımcı olur.</p>
+        </div>
+      </section>
+
+      <section class="panel panel--fact">
+        <div class="section-heading">
+          <span class="section-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V17h8v-2.3A7 7 0 0 0 12 2z"/>
+            </svg>
+          </span>
+          <h2>Biliyor muydun?</h2>
+        </div>
+        <p>Birçok işlemci aynı hesaplama üzerinde birlikte çalışabilir.</p>
+      </section>
+
+      <section class="panel panel--quiz" id="quiz" data-correct="true" data-hint="Paralel hesaplamayı düşün." data-success="Süper bilgisayarların gücünü keşfettin!">
+        <span class="quiz-eyebrow">KENDİNİ TEST ET</span>
+        <h2 class="quiz-question">Birden fazla bilgisayarın işlem gücü birleştirilebilir mi?</h2>
+        <div class="choices">
+          <button type="button" class="choice-btn" data-answer="true" aria-pressed="false">Evet</button>
+          <button type="button" class="choice-btn" data-answer="false" aria-pressed="false">Hayır</button>
+        </div>
+        <div id="feedback" class="feedback" aria-live="polite" hidden></div>
+        <button type="button" id="reset" class="reset-btn" hidden>↻ Yeniden dene</button>
+      </section>
+
+      <a class="cta-btn" href="https://www.truba.gov.tr/" target="_blank" rel="noopener noreferrer">
+        <span>Daha fazlasını keşfet</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7 17L17 7M9 7h8v8"/>
+        </svg>
+      </a>
+
+      <nav class="exhibit-nav" aria-label="Duraklar arası geçiş">
+        <a class="exhibit-nav-link" href="yaani.html">
+          <span class="exhibit-nav-label">← Önceki Durak</span>
+          <span class="exhibit-nav-title">06 · Yaani</span>
+        </a>
+        <a class="exhibit-nav-link exhibit-nav-link--next" href="ulak.html">
+          <span class="exhibit-nav-label">Sonraki Durak →</span>
+          <span class="exhibit-nav-title">08 · ULAK</span>
+        </a>
+      </nav>
+
+      <footer class="site-footer">
+        <p class="footer-motto">KEŞFET · ÖĞREN · ÜRET</p>
+        <a class="footer-link" href="index.html">Tüm teknolojiler</a>
+      </footer>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
